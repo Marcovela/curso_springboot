@@ -10,9 +10,14 @@
 <body>
     <h1>Informacion de empleado</h1>
      <ul>
+        <!-- porque Empleado esta bien si no tengo ninguna clase llamada asi asi?-->
+         <!--Empleado es el nombre del objeto que se pasa desde el controlador a la vista-->
+         <!--th:text="${Empleado.nombre}" significa que el valor del atributo nombre del objeto Empleado se mostrara en este lugar-->
         <li><strong>Nombre:</strong> <span th:text="${Empleado.nombre}"></span></li>
         <li><strong>Apellido:</strong> <span th:text="${Empleado.apellido}"></span></li>
-        <li><strong>Dirección:</strong> <span th:text="${Empleado.direccion}"></span></li>
+        <li>
+            <strong>Dirección:</strong> 
+            <span th:text="${Empleado.direccion != null ? Empleado.direccion: 'No tiene direccion'}"></span></li>
         <li><strong>Puesto:</strong> <span th:text="${Empleado.puesto}"></span></li>
         <li><strong>Edad:</strong> <span th:text="${Empleado.edad}"></span></li>
         <li><strong>Teléfono:</strong> <span th:text="${Empleado.telefono}"></span></li>

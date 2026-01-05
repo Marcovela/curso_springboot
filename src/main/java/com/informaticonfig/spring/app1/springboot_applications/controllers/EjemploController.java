@@ -15,8 +15,9 @@ public class EjemploController {
 
     public String info(Model model) {
     Empleados empleado1 = new Empleados("Juan", "Rodriguez",
-     "Calle 123", "Desarrollador", 35, 123456789, 001);
+     "calle primero N°1" , "Desarrollador", 35, 123456789, 001);
         model.addAttribute("Titulo","Detalles del Empleado");
+        // aqui esta la clave Empleado que se usa para referenciar el objeto en la vista
         model.addAttribute("Empleado",empleado1);
     return "detalles_info";
     }
